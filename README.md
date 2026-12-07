@@ -9,13 +9,13 @@
 <!--START_SECTION:waka-->
 
 ```txt
-From: 27 February 2026 - To: 05 December 2026
+From: 27 February 2026 - To: 06 December 2026
 
-Total Time: 431 hrs 35 mins
+Total Time: 431 hrs 50 mins
 
-Dart              96 hrs 17 mins        █████▒░░░░░░░░░░░░░░░░░░░   21.83 %
-Python            73 hrs 27 mins        ████░░░░░░░░░░░░░░░░░░░░░   16.66 %
-C++               58 hrs 33 mins        ███▒░░░░░░░░░░░░░░░░░░░░░   13.28 %
+Dart              96 hrs 17 mins        █████▒░░░░░░░░░░░░░░░░░░░   21.82 %
+Python            73 hrs 27 mins        ████░░░░░░░░░░░░░░░░░░░░░   16.65 %
+C++               58 hrs 47 mins        ███▒░░░░░░░░░░░░░░░░░░░░░   13.32 %
 Java              42 hrs 53 mins        ██▒░░░░░░░░░░░░░░░░░░░░░░   09.72 %
 JavaScript        31 hrs 24 mins        █▓░░░░░░░░░░░░░░░░░░░░░░░   07.12 %
 Other             9 hrs 27 mins         ▓░░░░░░░░░░░░░░░░░░░░░░░░   02.14 %
