@@ -9,16 +9,16 @@
 <!--START_SECTION:waka-->
 
 ```txt
-From: 27 February 2026 - To: 31 December 2026
+From: 27 February 2026 - To: 01 January 2027
 
-Total Time: 444 hrs 36 mins
+Total Time: 445 hrs 34 mins
 
-Dart                  97 hrs 31 mins        █████▒░░░░░░░░░░░░░░░░░░░   21.45 %
-Python                77 hrs 24 mins        ████▒░░░░░░░░░░░░░░░░░░░░   17.03 %
-C++                   61 hrs 49 mins        ███▒░░░░░░░░░░░░░░░░░░░░░   13.60 %
-Java                  42 hrs 53 mins        ██▒░░░░░░░░░░░░░░░░░░░░░░   09.43 %
-JavaScript            31 hrs 43 mins        █▓░░░░░░░░░░░░░░░░░░░░░░░   06.98 %
-Other                 9 hrs 58 mins         ▓░░░░░░░░░░░░░░░░░░░░░░░░   02.20 %
+Dart                  97 hrs 31 mins        █████▒░░░░░░░░░░░░░░░░░░░   21.41 %
+Python                77 hrs 24 mins        ████▒░░░░░░░░░░░░░░░░░░░░   16.99 %
+C++                   61 hrs 49 mins        ███▒░░░░░░░░░░░░░░░░░░░░░   13.57 %
+Java                  43 hrs 13 mins        ██▒░░░░░░░░░░░░░░░░░░░░░░   09.49 %
+JavaScript            31 hrs 43 mins        █▓░░░░░░░░░░░░░░░░░░░░░░░   06.97 %
+Other                 9 hrs 59 mins         ▓░░░░░░░░░░░░░░░░░░░░░░░░   02.19 %
 ```
 
 <!--END_SECTION:waka-->
